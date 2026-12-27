@@ -6,3 +6,5 @@ vim.opt.undodir = os.getenv("HOME") .. "/.local/state/nvim/tmp/undodir"
 vim.opt.undofile = true
 
 vim.g.lazyvim_python_lsp = "basedpyright"
+
+vim.opt.guifont = "Maple Mono NF:h15"
